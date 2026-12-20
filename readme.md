@@ -30,6 +30,7 @@ No program copies Photoshop exactly. Pick by what you do: retouching photographs
 - [Canva](https://www.canva.com) - Design from templates more than image editing; enough for social media graphics.
 - [Adobe Express](https://www.adobe.com/express/) - Adobe's own simple, free editor for quick graphics.
 - [Squoosh](https://squoosh.app) - Shrinks and converts images in the browser.
+- [DrawMini](https://drawmini.com) - A free Paint 11 style editor in the browser for simple drawing and quick edits, with layers, local autosave and PNG export, no account needed.
 
 ## Paid, without a subscription or with a cheaper one
 
